@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "riptide",
+	"version": "${version}",
+	"name": "Riptide",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "GPL-3.0",
+	"icon": "assets/riptide/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fn10.mods.riptide.Riptide"
+		],
+		"client": [
+			"fn10.mods.riptide.client.RiptideClient"
+		]
+	},
+	"mixins": [
+		"riptide.mixins.json",
+		{
+			"config": "riptide.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
